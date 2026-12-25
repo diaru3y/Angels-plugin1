@@ -1,0 +1,13 @@
+name: Angels
+version: 1.0.0
+main: me.angels.AngelPlugin
+api-version: '26.2'
+commands:
+  angel: { description: Angel commands, usage: "/angel help", permission: angels.admin }
+  gui: { description: Choose your angel, usage: "/gui", permission: angels.admin }
+  ability: { description: Use an angel ability, usage: "/ability <1|2|3>" }
+  trust: { description: Trust a player, usage: "/trust <name>" }
+  untrust: { description: Stop trusting a player, usage: "/untrust <name>" }
+  shield: { description: Toggle shield blocking, usage: "/shield <block|unblock>", permission: angels.admin }
+permissions:
+  angels.admin: { default: op }

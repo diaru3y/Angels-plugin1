@@ -1,0 +1,12 @@
+# true = use AngelsPack.zip textures (same as /angel pack on)
+resource-pack: false
+# true = shields can block (/shield block), false = they can't (/shield unblock)
+shield-blocking: false
+# Change recipes here. Shape is 3 rows, letters are defined under "keys". Restart after editing.
+recipes:
+  upgrader:
+    shape: [ "DGD", "GNG", "DGD" ]
+    keys: { D: DIAMOND_BLOCK, G: GOLD_BLOCK, N: NETHER_STAR }
+  rebirth:
+    shape: [ "ETE", "DND", "ETE" ]
+    keys: { E: EMERALD_BLOCK, T: TOTEM_OF_UNDYING, D: DIAMOND_BLOCK, N: NETHERITE_INGOT }
